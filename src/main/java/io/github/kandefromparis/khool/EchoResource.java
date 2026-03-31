@@ -1,7 +1,7 @@
 package io.github.kandefromparis.khool;
 
-import javax.ws.rs.*;
-import javax.ws.rs.core.MediaType;
+import jakarta.ws.rs.*;
+import jakarta.ws.rs.core.MediaType;
 
 @Path("/echo")
 public class EchoResource {
